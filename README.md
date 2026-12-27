@@ -4,7 +4,7 @@ A single-player, browser-based 2D cartoon stealth adventure set in a modern Indi
 
 # Live Demo
 
-Play the Game: https://holy-mayhem.netlify.app/
+Play the Game: Holi-Mayhem(https://holy-mayhem.netlify.app/)
 
 GitHub Repository: https://github.com/yogitahuja2005-ops/Holi-Mayhem
 
