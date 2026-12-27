@@ -2,9 +2,18 @@
 
 A single-player, browser-based 2D cartoon stealth adventure set in a modern Indian residential colony during Holi. Colour neighbours with the one and only Basic Pichkari, break line of sight, duck into houses, and finally bring the Festival Leader into the celebration.
 
+# Live Demo
+
+Play the Game: https://holy-mayhem.netlify.app/
+
+GitHub Repository: https://github.com/yogitahuja2005-ops/Holi-Mayhem
+
 ## Screenshots
 
-Screenshots are intentionally not included yet. Add captured gameplay images here before publishing a repository.
+<img width="1243" height="560" alt="Screenshot 2026-12-27 154521" src="https://github.com/user-attachments/assets/36af97e6-3d39-4528-935b-ba3f5ae99426" />
+<img width="813" height="499" alt="Screenshot 2026-12-27 154724" src="https://github.com/user-attachments/assets/2f01026e-434d-4eb7-9ae2-46b014223d4c" />
+<img width="1254" height="538" alt="Screenshot 2026-12-27 154542" src="https://github.com/user-attachments/assets/0b9468e4-a290-49cb-9a93-59de7048dba8" />
+
 
 ## Gameplay features
 
@@ -84,6 +93,8 @@ Create a focused branch, keep changes dependency-free where possible, test `npm 
 
 ## Developer
 
-- Name: [YOUR NAME]
-- GitHub: [YOUR GITHUB PROFILE]
-- Contact: [YOUR CONTACT]
+- Name: Yogit Ahuja
+- GitHub: @yogitahuja2005-ops
+
+Made with creativity and a little extra gulal!
+Happy Holi! 🌈
